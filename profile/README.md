@@ -5,25 +5,18 @@
   </picture>
 </p>
 
-<p align="center"><em>A one-person lab for small, well-made software. Brewed slowly, shipped often.</em></p>
+<p align="center"><em>Small software, freshly brewed. Fueled entirely by coffee.</em></p>
 
 ---
 
-### What's brewing
+We turn caffeine into code, one cup at a time. Some of it is strong, some of it is decaf, and all of it is made with care.
 
-**[ChalkBeta](https://chalkbeta.app)**: a climbing companion for every discipline. Log sessions, work projects, train on the hangboard, and get coaching that learns from your climbs.
-
-More on the stove.
-
-### How we work
-
-- **Small and sharp.** One person and a few good agents, with test-first builds and every change reviewed.
-- **Cheap to run.** Built on Cloudflare Workers and Neon Postgres, scaled to zero when idle.
-- **Shipped daily.** Every merge goes straight to production.
+Currently brewing: **[ChalkBeta](https://chalkbeta.app)**. More on the stove.
 
 ```text
 $ brew install coffee
+==> Grinding beans
 ==> Pouring coffee--1.0.0
 ==> Caveats
-    Best served with a fresh terminal.
+    Bugs are just beans that haven't been roasted yet.
 ```
